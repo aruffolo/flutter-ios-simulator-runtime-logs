@@ -1,0 +1,7 @@
+interface:
+  display_name: "Flutter iOS Runtime Logs"
+  short_description: "Captures Flutter and native iOS simulator logs."
+  default_prompt: "Use $flutter-ios-simulator-runtime-logs to launch my Flutter app on iOS Simulator and capture logs."
+
+policy:
+  allow_implicit_invocation: true
